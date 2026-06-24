@@ -1,0 +1,186 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    height:100vh;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    height:100vh;
+}
+
+.left-section{
+    position:relative;
+}
+
+.left-section img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.overlay{
+    position:absolute;
+    top:50px;
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+    color:white;
+    width:80%;
+}
+
+.overlay h2{
+    font-size:60px;
+    font-weight:100;
+    line-height:1;
+    margin-bottom:20px;
+}
+
+.overlay p{
+    width:400px;
+    margin:auto;
+    font-size:13px;
+    line-height:1.6;
+}
+
+.right-section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+}
+
+.form-box{
+    width:320px;
+}
+
+header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+header h1{
+    font-size:42px;
+    font-weight:500;
+    margin-bottom:8px;
+}
+
+header p{
+    font-size:11px;
+    color:#666;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group label{
+    font-size:12px;
+    margin-bottom:5px;
+}
+
+.form-group input{
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:4px;
+    font-size:12px;
+}
+
+.form-group input:focus{
+    outline:none;
+    border-color:black;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:11px;
+}
+
+.remember{
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+
+.links{
+    display:flex;
+    gap:8px;
+}
+
+.links a{
+    text-decoration:none;
+    color:black;
+    font-size:11px;
+}
+
+.links a:hover{
+    text-decoration:underline;
+}
+
+button{
+    background:black;
+    color:white;
+    border:none;
+    height:42px;
+    border-radius:4px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#222;
+}
+
+button:focus{
+    outline:2px solid #555;
+}
+
+footer{
+    text-align:center;
+    margin-top:15px;
+    font-size:11px;
+}
+
+footer a{
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:768px){
+
+    .container{
+        grid-template-columns:1fr;
+    }
+
+    .left-section{
+        display:none;
+    }
+
+    .form-box{
+        width:90%;
+    }
+
+    .overlay p{
+        width:100%;
+    }
+}
